@@ -445,9 +445,20 @@
                                             <Button Content="×10" Command="{Binding MultiplyAllAmountsCommand}" 
                                                     CommandParameter="10" Padding="8,4" Margin="0,0,4,0"
                                                     ToolTip="10x all amounts"/>
+                                            <Button Content="Set 100" Command="{Binding SetAllAmountsCommand}" 
+                                                    CommandParameter="100" Padding="8,4" Margin="0,0,4,0"
+                                                    ToolTip="Set all to 100"/>
+                                            <Button Content="Set 300" Command="{Binding SetAllAmountsCommand}" 
+                                                    CommandParameter="300" Padding="8,4" Margin="0,0,4,0"
+                                                    ToolTip="Set all to 300"/>
+                                            <!--
                                             <Button Content="Set 999" Command="{Binding SetAllAmountsCommand}" 
                                                     CommandParameter="999" Padding="8,4" Margin="0,0,4,0"
                                                     ToolTip="Set all to 999"/>
+                                            -->
+                                            <Button Content="Set 1000" Command="{Binding SetAllAmountsCommand}" 
+                                                    CommandParameter="1000" Padding="8,4" Margin="0,0,4,0"
+                                                    ToolTip="Set all to 1000"/>
                                             <Button Content="Set 9999" Command="{Binding SetAllAmountsCommand}" 
                                                     CommandParameter="9999" Padding="8,4"
                                                     ToolTip="Set all to 9999"/>
@@ -568,6 +579,7 @@
                                             <Button Content="10" Click="SetAmount_Click" Tag="10" Padding="12,4" Margin="0,0,4,0"/>
                                             <Button Content="100" Click="SetAmount_Click" Tag="100" Padding="12,4" Margin="0,0,4,0"/>
                                             <Button Content="999" Click="SetAmount_Click" Tag="999" Padding="12,4" Margin="0,0,4,0"/>
+                                            <Button Content="1000" Click="SetAmount_Click" Tag="1000" Padding="12,4" Margin="0,0,4,0"/>
                                             <Button Content="9999" Click="SetAmount_Click" Tag="9999" Padding="12,4"/>
                                         </StackPanel>
 

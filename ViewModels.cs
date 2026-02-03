@@ -629,9 +629,12 @@ public partial class MainViewModel : ObservableObject
             DefaultExt = ".sav"
         };
 
+        /*
         string defaultPath = Path.Combine(
             Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
             "StarRupture", "Saved", "SaveGames");
+        */
+        string defaultPath = Path.Combine("C:", "Program Files (x86)", "Steam", "userdata", "38725672", "1631270", "remote", "Saved", "SaveGames");
 
         if (Directory.Exists(defaultPath))
         {
